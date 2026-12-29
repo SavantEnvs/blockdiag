@@ -1,0 +1,11 @@
+[blockdiag]
+fontmap = fontmap.ini
+antialias = True
+
+[fontmap]
+sansserif: /usr/share/fonts/DejaVuSans.ttf
+sansserif-bold: /usr/share/fonts/DejaVuSans-Bold.ttf:1
+serif: /usr/share/fonts/DejaVuSerif.ttf
+
+[fontalias]
+fantasy = sansserif

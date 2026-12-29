@@ -1,0 +1,10 @@
+project: savantenvs/blockdiag
+target: fuzz-render
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-render/testsuite
+cmds:
+  - cmd: /mayhem/fuzz-render
+    libfuzzer: true
+    max_length: 8192
+    timeout: 10
